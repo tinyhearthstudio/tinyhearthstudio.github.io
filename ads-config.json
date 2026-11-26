@@ -1,7 +1,10 @@
 {
   "version": 1,
-  "updated": "2026-11-18",
+  "updated": "2026-11-26",
   "testAds": {
-    "wobblecourier": { "fromVersionCode": 1 }
+    "wobblecourier": {
+      "fromVersionCode": 1,
+      "toVersionCode": 3
+    }
   }
 }
