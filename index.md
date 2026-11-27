@@ -78,7 +78,7 @@ Pull pins, open valves, flip levers and drop parts to fix the town's broken mach
 <img src="wobble-courier-icon.png" alt="Wobble Courier icon" width="96" align="left" style="margin-right:16px;border-radius:20px">
 
 ### Wobble Courier
-*Coming soon to Google Play*
+**[Get it on Google Play](https://play.google.com/store/apps/details?id=com.tinyhearthstudio.wobblecourier)**
 
 Push a cart piled high with fragile treasures down a winding road. Anything that touches the ground smashes, and you're paid only for what arrives in one piece. A 3D physics delivery game with 120 levels in 6 districts.
 

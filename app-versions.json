@@ -3,9 +3,10 @@
   "updated": "2026-11-27",
   "games": {
     "puffinbakehouse": { "play": { "latestVersionCode": 21, "minVersionCode": 0 } },
-    "reefbloom":       { "play": { "latestVersionCode": 11, "minVersionCode": 0 } },
-    "glowloop":        { "play": { "latestVersionCode": 14, "minVersionCode": 0 } },
-    "nudgeville":      { "play": { "latestVersionCode": 11, "minVersionCode": 0 } },
-    "gearwick":        { "play": { "latestVersionCode": 8,  "minVersionCode": 0 } }
+    "reefbloom": { "play": { "latestVersionCode": 11, "minVersionCode": 0 } },
+    "glowloop": { "play": { "latestVersionCode": 14, "minVersionCode": 0 } },
+    "nudgeville": { "play": { "latestVersionCode": 11, "minVersionCode": 0 } },
+    "gearwick": { "play": { "latestVersionCode": 8, "minVersionCode": 0 } },
+    "wobblecourier": { "play": { "latestVersionCode": 4, "minVersionCode": 0 } }
   }
 }
