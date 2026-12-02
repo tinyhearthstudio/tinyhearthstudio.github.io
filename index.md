@@ -17,7 +17,7 @@ Tinyhearth Studio is an independent game studio. We make warm, beautiful mobile 
 
 Grandma Puffin left you the keys to a tiny bakery on a windy cliff. Bake fresh bread, serve a line of hungry animal customers and grow her little shop into a chain of ten cozy shops, all the way to a diner in space. Plays offline.
 
-[Privacy policy](puffin-bakehouse-privacy.html) · Support: tinyhearthstudio.games@gmail.com
+[Privacy policy](puffin-bakehouse-privacy.html) · Support: hello@tinyhearth-studio.com
 
 <br clear="left">
 
@@ -30,7 +30,7 @@ Grandma Puffin left you the keys to a tiny bakery on a windy cliff. Bake fresh b
 
 Clear blocks to rescue sea creatures and grow a coral reef of your own. A calm block puzzle with a new goal every level and a Daily Tide puzzle. Plays offline.
 
-[Privacy policy](reefbloom-privacy.html) · Support: tinyhearthstudio.games@gmail.com
+[Privacy policy](reefbloom-privacy.html) · Support: hello@tinyhearth-studio.com
 
 <br clear="left">
 
@@ -43,7 +43,7 @@ Clear blocks to rescue sea creatures and grow a coral reef of your own. A calm b
 
 Draw loops of light to catch fireflies under a starry sky. Mix colours to discover 120 firefly species, relight 300 levels across 10 night realms and grow your own Night Garden. Plays offline.
 
-[Privacy policy](glowloop-privacy.html) · Support: tinyhearthstudio.games@gmail.com
+[Privacy policy](glowloop-privacy.html) · Support: hello@tinyhearth-studio.com
 
 <br clear="left">
 
@@ -56,7 +56,7 @@ Draw loops of light to catch fireflies under a starry sky. Mix colours to discov
 
 Watch the mishap, rewind time, then make one nudge and a chain reaction rescues an animal friend. A cute physics puzzle with 120 hand-checked levels in 6 worlds and a daily puzzle. Plays offline.
 
-[Privacy policy](nudgeville-privacy.html) · Support: tinyhearthstudio.games@gmail.com
+[Privacy policy](nudgeville-privacy.html) · Support: hello@tinyhearth-studio.com
 
 <br clear="left">
 
@@ -69,7 +69,7 @@ Watch the mishap, rewind time, then make one nudge and a chain reaction rescues 
 
 Pull pins, open valves, flip levers and drop parts to fix the town's broken machines. A physics puzzle with 120 levels in 6 worlds, a daily puzzle and gentle hints. Plays offline.
 
-[Privacy policy](gearwick-privacy.html) · Support: tinyhearthstudio.games@gmail.com
+[Privacy policy](gearwick-privacy.html) · Support: hello@tinyhearth-studio.com
 
 <br clear="left">
 
@@ -82,7 +82,7 @@ Pull pins, open valves, flip levers and drop parts to fix the town's broken mach
 
 Push a cart piled high with fragile treasures down a winding road. Anything that touches the ground smashes, and you're paid only for what arrives in one piece. A 3D physics delivery game with 120 levels in 6 districts.
 
-[Privacy policy](wobble-courier-privacy.html) · Support: tinyhearthstudio.games@gmail.com
+[Privacy policy](wobble-courier-privacy.html) · Support: hello@tinyhearth-studio.com
 
 <br clear="left">
 
@@ -99,7 +99,7 @@ Push a cart piled high with fragile treasures down a winding road. Anything that
 
 ## Contact
 
-For business or general questions: **tinyhearthstudio.games@gmail.com**
+For business or general questions: **hello@tinyhearth-studio.com**
 
 For help with a specific game, write to the same address and tell us which game it is.
 
