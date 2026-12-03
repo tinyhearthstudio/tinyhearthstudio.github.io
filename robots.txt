@@ -1,3 +1,0 @@
-User-agent: *
-Allow: /
-Sitemap: https://tinyhearth-studio.com/sitemap.xml
