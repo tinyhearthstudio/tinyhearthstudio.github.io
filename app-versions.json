@@ -6,7 +6,7 @@
     "reefbloom": { "play": { "latestVersionCode": 13, "minVersionCode": 0 } },
     "glowloop": { "play": { "latestVersionCode": 15, "minVersionCode": 0 } },
     "nudgeville": { "play": { "latestVersionCode": 13, "minVersionCode": 0 } },
-    "gearwick": { "play": { "latestVersionCode": 9, "minVersionCode": 0 } },
+    "gearwick": { "play": { "latestVersionCode": 10, "minVersionCode": 0 } },
     "wobblecourier": { "play": { "latestVersionCode": 7, "minVersionCode": 0 } }
   }
 }
